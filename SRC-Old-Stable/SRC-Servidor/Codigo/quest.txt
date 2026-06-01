@@ -1,0 +1,235 @@
+Agregar en handledata en Select Case UCase$(Left$(rdata, 9)) lo siguiente
+
+
+
+Case "/QUEST " 
+rdata = Right$(rdata, Len(rdata) - 9) 
+'Se asegura que el target es un npc
+If rdata = "" Then 
+Call SendData(ToIndex, UserIndex, 0, "||No pusiste el numero de Quest." & FONTTYPE_INFO) 
+Exit Sub 
+End If 
+
+If rdata > NumeroRegalos Then 
+Call SendData(ToIndex, UserIndex, 0, "||Pusiste el numero de Quest Inexistente." & FONTTYPE_INFO) 
+Exit Sub 
+End If 
+
+If UserList(UserIndex).flags.TargetNpc = 0 Then 
+Call SendData(ToIndex, UserIndex, 0, "||Primero tenes que seleccionar un personaje, hace click izquierdo sobre el." & FONTTYPE_INFO) 
+Exit Sub 
+
+End If 
+
+If Npclist(UserList(UserIndex).flags.TargetNpc).NPCtype <> 7 _ 
+Or UserList(UserIndex).flags.Muerto <> 0 Then Exit Sub 
+
+If Distancia(UserList(UserIndex).Pos, Npclist(UserList(UserIndex).flags.TargetNpc).Pos) > 4 Then 
+Call SendData(ToIndex, UserIndex, 0, "||El Gobernador no puede darte el premio debido a que estas demasiado lejos." & FONTTYPE_INFO) 
+Exit Sub 
+
+End If 
+
+If Npclist(UserList(UserIndex).flags.TargetNpc).flags.Faccion = 0 Then 
+Call QuitarQuestObj(UserIndex, rdata) 
+Else 
+Call QuitarQuestObj(UserIndex, rdata) 
+
+End If 
+
+Exit Sub
+
+--------------------------------------------------------------------------------------------------------
+
+'Esto va en el modulo InvUsuario
+
+
+
+Sub QuitarUserQuestInvItem(ByVal UserIndex As Integer, ByVal Slot As Byte, ByVal Cantidad As Integer) 
+
+
+
+Dim MiObj As Obj 
+'Desequipa 
+If Slot < 1 Or Slot > MAX_INVENTORY_SLOTS Then Exit Sub 
+
+If UserList(UserIndex).Invent.Object(Slot).Equipped = 1 Then Call Desequipar(UserIndex, Slot) 'Quita un objeto 
+If UserList(UserIndex).Invent.Object(Slot).Amount < Cantidad Then 
+Call SendData(ToIndex, UserIndex, 0, "||¡Lamento pero no llegas a la cantidad para tu Premio " & FONTTYPE_INFO)
+Exit Sub 
+End If 
+
+UserList(UserIndex).Invent.Object(Slot).Amount = UserList(UserIndex).Invent.Object(Slot).Amount - Cantidad '¿Quedan mas?
+If UserList(UserIndex).Invent.Object(Slot).Amount <= 0 Then 
+UserList(UserIndex).Invent.NroItems = UserList(UserIndex).Invent.NroItems - 1 
+UserList(UserIndex).Invent.Object(Slot).ObjIndex = 0 
+UserList(UserIndex).Invent.Object(Slot).Amount = 0 
+End If 
+
+Dim nPos As WorldPos 
+
+MiObj.Amount = CantidadQuest 
+MiObj.ObjIndex = RegaloQuest 
+
+
+If Not MeterItemEnInventario(UserIndex, MiObj) Then 
+Call TirarItemAlPiso(UserList(UserIndex).Pos, MiObj) 
+End If 
+
+Call SendData(ToIndex, UserIndex, 0, "||¡Has Obtenido tu Premio " & FONTTYPE_INFO) 
+Dim mifile As Integer 
+mifile = FreeFile 
+Open App.Path & "\logs\Quest.log" For Append Shared As #mifile 
+Print #mifile, UserList(UserIndex).Name & " Cambio: Quest " & UserList(UserIndex).Invent.Object(Slot).ObjIndex 
+Close #mifile
+
+
+
+
+
+End Sub
+
+Sub QuitarQuestObj(ByVal UserIndex As Integer, ByVal rdata As Integer) 
+
+Dim j As Integer 
+For j = 1 To MAX_INVENTORY_SLOTS 
+
+If UserList(UserIndex).Invent.Object(j).ObjIndex > 0 Then 
+If (rdata) > 0 Then
+ObjetoQuest = Regalos(rdata).Pido
+CantidadParaQuest = Regalos(rdata).CantPido
+RegaloQuest = Regalos(rdata).Doy
+CantidadQuest = Regalos(rdata).CantDoy
+Else
+ObjetoQuest = ObjetoQuest
+CantidadParaQuest = CantidadParaQuest
+RegaloQuest = RegaloQuest 
+CantidadQuest = CantidadQuest 
+End If 
+
+If UserList(UserIndex).Invent.Object(j).ObjIndex = ObjetoQuest Then _ 
+Call QuitarUserQuestInvItem(UserIndex, j, CantidadParaQuest) 
+Call UpdateUserInv(False, UserIndex, j) 
+End If
+
+Next
+
+
+End Sub
+--------------------------------------------------------------------------------------------------------
+
+'Esto en declaraciones 
+
+
+
+
+
+Public CantidadParaQuest As Integer 
+Public ObjetoQuest As Integer 
+Public RegaloQuest As Integer 
+Public CantidadQuest As Integer 
+En LoadSini 
+
+'[ReyarB] 
+ObjetoQuest = val(GetVar(IniPath & "Server.ini", "OBJETOSDECAMBIOS", "ObjetoQuest")
+FrmInterv.txtObjetoQuest.Text = ObjetoQuest 
+
+RegaloQuest = val(GetVar(IniPath & "Server.ini", "OBJETOSDECAMBIOS", "RegaloQuest")
+FrmInterv.txtRegaloQuest.Text = RegaloQuest 
+
+CantidadQuest = val(GetVar(IniPath & "Server.ini", "OBJETOSDECAMBIOS", "CantidadQuest")
+FrmInterv.txtCantidadQuest.Text = CantidadQuest
+
+CantidadParaQuest = val(GetVar(IniPath & "Server.ini", "OBJETOSDECAMBIOS", "CantidadParaQuest")
+FrmInterv.txtCantidadParaQuest.Text = CantidadParaQuest
+
+----------------------------------------------------------------------------- 
+
+CREAR REGALOS.DAT
+
+'cambio de objetos pueden ser cualquier cantidad de numeros de regalos
+
+
+
+[INIT]
+NumeroRegalos=8
+
+[Regalo1]
+Pido=40
+CantPido=1
+Doy=531
+CantDoy=1
+
+[Regalo2]
+Pido=40
+CantPido=1
+Doy=473
+CantDoy=50
+
+[Regalo3]
+Pido=40
+CantPido=2
+Doy=536
+CantDoy=1
+
+[Regalo4]
+Pido=40
+CantPido=2
+Doy=474
+CantDoy=1
+
+[Regalo5]
+Pido=40
+CantPido=2
+Doy=475
+CantDoy=1
+
+[Regalo6]
+Pido=40
+CantPido=2
+Doy=476
+CantDoy=1
+
+[Regalo7]
+Pido=40
+CantPido=2
+Doy=477
+CantDoy=1
+
+[Regalo8]
+Pido=40
+CantPido=2
+Doy=478
+CantDoy=1
+
+------------------------------------------------------------ 
+
+Agregar en server.ini
+
+
+
+[OBJETOSDECAMBIOS]
+ObjetoQuest= 40
+RegaloQuest= 414
+CantidadQuest= 1
+CantidadParaQuest= 1
+
+
+
+Crear un npc para el cambio en NPC.DAT
+
+
+
+
+
+[NPC108] ' ENTRAGO DE PREMIOS
+Name=Lord Quest 
+NpcType=7 
+Desc=Hola buen amigo, Si ya tienes los Objetos de la Quest pon /QUEST y el numero
+Head=0 
+Body=4 
+Heading=3 
+Movement=1
+Attackable=0
+
+Espero que les sirva 

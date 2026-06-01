@@ -1,0 +1,244 @@
+[HECHIZO32]
+Nombre=Enrredar
+Desc=Paraliza por un momento a la victima.
+PalabrasMagicas=HILX VORP PLANT
+
+HechizeroMsg=Has Enrredado a
+TargetMsg=te ha Enrredado.
+PropioMsg=Te has Enrredado.
+
+Tipo=2
+WAV=16
+FXgrh=12
+loops=1
+Paraliza=1
+
+MinSkill=70
+ManaRequerido=350
+
+Target=3
+
+
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+
+[HECHIZO35]
+Nombre=Explocion
+Desc=Causa 80 a 110 puntos de daño a la victima.
+PalabrasMagicas=InRaT'Bum'TaX
+HechizeroMsg=Has lanzado Explocion sobre
+TargetMsg=lanzo Explocion vos.
+PropioMsg=Has lanzado Explocion sobre ti.
+Tipo=1
+WAV=27
+FXgrh=23
+Loops=1
+Resis=1
+
+SubeHP=2
+MinHP=80
+MaxHP=100
+    
+MinSkill=90
+ManaRequerido=1200
+
+Target=3
+
+
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+[HECHIZO36]
+Nombre=Onda electrica
+Desc=Causa 85 a 125 puntos de daño a las criaturas.
+PalabrasMagicas=VAX EN TERD'
+HechizeroMsg=Has lanzado Onda electrica sobre
+TargetMsg=lanzo Onda electrica sobre vos.
+PropioMsg=Has lanzado Onda electrica sobre ti.
+Tipo=1
+WAV=16
+FXgrh=22
+loops=1
+Resis=1
+
+SubeHP=2
+MinHP=60
+MaxHP=90
+    
+SubeMana=0
+MinMana=0
+MaxMana=0
+    
+SubeSta=0
+MinSta=0
+MaxSta=0
+    
+SubeHam=0
+MinHam=0
+MaxHam=0
+    
+SubeSed=0
+MinSed=0
+MaxSed=0
+
+Invisibilidad=0
+Paraliza=0
+CuraVeneno=0
+Envenena=0
+Maldicion=0
+Revivir=0
+
+Invoca=0
+NumNpc=0
+
+materializa=0
+itemindex=0
+
+MinSkill=75
+ManaRequerido=1250
+
+Target=2
+
+
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+[HECHIZO38]
+Nombre=Tsunami
+Desc=Causa 70 a 105 puntos de daño a la victima.
+PalabrasMagicas=Acua'In'StranG
+HechizeroMsg=Has lanzado Tsunami sobre
+TargetMsg=lanzo Tsunami vos.
+PropioMsg=Has lanzado Tsunami sobre ti.
+Tipo=1
+WAV=27
+FXgrh=16
+Loops=1
+Resis=1
+
+SubeHP=2
+MinHP=60
+MaxHP=90
+    
+MinSkill=75
+ManaRequerido=675
+
+Target=3
+
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+[HECHIZO40]
+Nombre=Invocar Super esqueleto Guerrero
+Desc=Invocar Super esqueleto Guerrero
+PalabrasMagicas=EsQLeT'Wars
+HechizeroMsg=Has invocado un Super esqueleto Guerrero
+Tipo=4
+WAV=17
+Invoca=1
+NumNpc=580
+Cant=1
+MinSkill=75
+ManaRequerido=1450
+Target=4
+
+
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+[HECHIZO41]
+Nombre=Invocar Super Lord Sombie
+Desc=Invocar Super Lord Sombie
+PalabrasMagicas=SoMbS'SrP
+HechizeroMsg=Has invocado un Super Lord Sombie
+Tipo=4
+WAV=17
+Invoca=1
+NumNpc=581
+Cant=1
+MinSkill=100
+ManaRequerido=550
+Target=4
+
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+[HECHIZO42]
+Nombre=Explocion Atomica
+Desc=Causa 180 a 220 puntos de daño a la victima.
+PalabrasMagicas=KiLl'AtMiC
+HechizeroMsg=Has lanzado Explocion Atomica sobre
+TargetMsg=lanzo Explocion Atomica sobre vos.
+PropioMsg=Has lanzado Explocion Atomica sobre ti.
+Tipo=1
+WAV=27
+FXgrh=27
+Loops=1
+Resis=1
+
+SubeHP=2
+MinHP=140
+MaxHP=120
+    
+MinSkill=83
+ManaRequerido=1450
+
+Target=3
+
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+[HECHIZO35]
+Nombre=Coraza de Hielo
+Desc=Causa 60 a 70 puntos de daño a la victima por accion del hielo y la congela.
+PalabrasMagicas=Acua'In'StranG
+HechizeroMsg=Has lanzado Coraza de Hielo sobre
+TargetMsg=lanzo Coraza de Hielo vos.
+PropioMsg=Has lanzado Coraza de Hielo sobre ti.
+Tipo=2
+WAV=27
+FXgrh=24
+Loops=1
+Resis=1
+Paraliza=1
+
+SubeHP=2
+MinHP=55
+MaxHP=60
+    
+MinSkill=75
+ManaRequerido=750
+
+Target=3
+
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+'&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&

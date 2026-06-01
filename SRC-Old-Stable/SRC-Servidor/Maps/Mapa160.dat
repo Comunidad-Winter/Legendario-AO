@@ -1,0 +1,15 @@
+[nirvanaville4]
+Name=Nuevo Mapa
+MusicNum=1
+StartPos=0-0-0
+Restringir=No
+[nuevos\Mapa160]
+StartPos=0-0-0
+Terreno=NIEVE
+Zona=CAMPO
+Restringir=No
+[nuevos\De nirvana\Mapa160]
+StartPos=0-0-0
+Terreno=NIEVE
+Zona=CAMPO
+Restringir=No

@@ -1,0 +1,224 @@
+[INIT]
+NumeroRegalos=9
+
+[Regalo1]'
+Pido=414
+CantPido=2000
+Doy=631
+CantDoy=1
+
+[Regalo2]'Pollo x Anillo De Defensa
+Pido=26 
+CantPido=2000
+Doy=630
+CantDoy=1
+
+[Regalo3]'
+Pido=415
+CantPido=7500
+Doy=671
+CantDoy=1
+
+[Regalo4]'
+Pido=183
+CantPido=3000
+Doy=672
+CantDoy=1
+
+[Regalo5]'
+Pido=237
+CantPido=1000
+Doy=632
+CantDoy=1
+
+[Regalo6]'
+Pido=398
+CantPido=1000
+Doy=633
+CantDoy=1
+
+[Regalo7]'
+Pido=553
+CantPido=10000
+Doy=673
+CantDoy=1
+
+[Regalo8]'Atlas Argentum x 
+Pido=40
+CantPido=20
+Doy=478
+CantDoy=1
+
+[Regalo9]'mata dracos
+Pido=554
+CantPido=500
+Doy=402
+CantDoy=1
+
+[Regalo10]'Gema guerrero
+Pido=554
+CantPido=500
+Doy=402
+CantDoy=1
+
+[Regalo11]'gema mago
+Pido=554
+CantPido=500
+Doy=402
+CantDoy=1
+
+[Regalo12]'gema tirador
+Pido=554
+CantPido=500
+Doy=402
+CantDoy=1
+
+[Regalo13]'gema leñador
+Pido=554
+CantPido=500
+Doy=402
+CantDoy=1
+
+[Regalo14]'gema pescador
+Pido=554
+CantPido=500
+Doy=402
+CantDoy=1
+
+[Regalo15]'gema herrero
+Pido=554
+CantPido=500
+Doy=402
+CantDoy=1
+
+[Regalo16]'gema minero
+Pido=554
+CantPido=500
+Doy=402
+CantDoy=1
+
+[Regalo17]'gema carpintero
+Pido=554
+CantPido=500
+Doy=402
+CantDoy=1
+
+[Regalo18]'gema druida
+Pido=554
+CantPido=500
+Doy=402
+CantDoy=1
+
+[Regalo19]'gema ladron
+Pido=554
+CantPido=500
+Doy=402
+CantDoy=1
+
+[Regalo20]'gema acolito
+Pido=554
+CantPido=500
+Doy=402
+CantDoy=1
+
+[Regalo21]'gema arquero
+Pido=554
+CantPido=500
+Doy=402
+CantDoy=1
+
+[Regalo22]'gema brujo
+Pido=554
+CantPido=500
+Doy=402
+CantDoy=1
+
+[Regalo23]'gema naturalista
+Pido=554
+CantPido=500
+Doy=402
+CantDoy=1
+
+[Regalo24]'gema artesano
+Pido=554
+CantPido=500
+Doy=402
+CantDoy=1
+
+[Regalo25]'gema aserrador
+Pido=554
+CantPido=500
+Doy=402
+CantDoy=1
+
+[Regalo26]'gema pirata
+Pido=554
+CantPido=500
+Doy=402
+CantDoy=1
+
+[Regalo27]'gema marinero
+Pido=554
+CantPido=500
+Doy=402
+CantDoy=1
+
+[Regalo28]'gema bandido
+Pido=554
+CantPido=500
+Doy=402
+CantDoy=1
+
+[Regalo29]'gema asesino
+Pido=554
+CantPido=500
+Doy=402
+CantDoy=1
+
+[Regalo30]'gema bardo
+Pido=554
+CantPido=500
+Doy=402
+CantDoy=1
+
+[Regalo31]'gema hechizero
+Pido=554
+CantPido=500
+Doy=402
+CantDoy=1
+
+[Regalo32]'gema sacerdote
+Pido=554
+CantPido=500
+Doy=402
+CantDoy=1
+
+[Regalo33]'gema clerigo
+Pido=554
+CantPido=500
+Doy=402
+CantDoy=1
+
+[Regalo34]'gema paladin
+Pido=554
+CantPido=500
+Doy=402
+CantDoy=1
+
+[Regalo35]'gema Mercenario
+Pido=554
+CantPido=5000
+Doy=402
+CantDoy=1
+
+[Regalo36]'gema Gladiador
+Pido=554
+CantPido=5000
+Doy=402
+CantDoy=1
+
+[Regalo37]'gema Cazador
+Pido=414
+CantPido=5000
+Doy=402
+CantDoy=1

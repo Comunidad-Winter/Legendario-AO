@@ -1,0 +1,27 @@
+= OpenLegendarioAO by OuTiMe =
+
+Hice un duro trabajo para sacar Legendario AO adelante... Y ahora, todo este trabajo se echa a perder
+por cuestiones económicas del staff. Por ello, he decidido publicar el código fuente y todas las
+utilidades que en su día se utilizaban en el servidor oficial para que alguien lo siga programando y
+le saque mayor provecho.
+
+Antes de que se me olvide, esta versión inicial (1.7) creo recordar que tiene un fallo en la conexión
+cliente<->servidor, por lo que no conectara. Por ello, libero el source para que alguien lo arregle
+mientras yo me tomo unas buenas vacaciones. El servidor y cliente precompilados están preparados para
+conectar a localhost, si se desea cambiar, se tiene que acceder al source code. Porfavor, ¡arréglalo
+si puedes! También hay que acabar el sistema de consultas de GM, es sencillo, le faltan unos retoques;
+esto estaba reservado para la versión 1.8, pero no lo llegué a hacer.
+
+Mi e-mail es outime@gmail.com; si eres tú una persona con buena iniciativa que quiere hacer un servidor
+serio y ya tiene programadores, agradecería que me avisara para ver el progreso del mismo (me gusta
+que desarrollen mi proyecto y hagan un buen trabajo).
+
+http://sourceforge.net/projects/legendarioao => Actualizaciones, noticias...
+
+Agrego que está permitido hacer cualquier modificación (obviamente, para algo he publicado el source)
+pero con una restricción (lógicamente, también), y ésta es que siempre que se haga un servidor basado
+en este código se deban poner los créditos (en alguna parte ha de figurar 'basado en LegendarioAO,
+descargable desde [websourceforge]').
+
+Por último, agradecer a toda la comunidad de jugadores los aportes hechos hacia mí, agradecimientos,
+etc. Espero verles pronto por algún otro servidor.

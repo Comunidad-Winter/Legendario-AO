@@ -1,0 +1,8 @@
+[MAIN]
+NumZonas=1
+
+[ZONA1]
+Nombre=Nix
+Map=34
+X=50
+Y=50

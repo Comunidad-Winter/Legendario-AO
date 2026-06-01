@@ -1,0 +1,28 @@
+Public Const STAT_MAXELV = 150	nivel
+Public Const STAT_MAXHP = 1500	vida
+Public Const STAT_MAXSTA = 1500	energia
+Public Const STAT_MAXMAN = 2000	mana
+Public Const STAT_MAXHIT = 99	golpe
+Public Const STAT_MAXDEF = 99	defensa
+
+apartir del nivel 35 el multiplicador de nivel baja 1.1
+agregado Loteria
+agregado pocion de energia
+agregado pocion de desparalizar
+no se puede equipar armas de dos manos o arcos cuando esta equipado el
+escudo y viceversa, tampoco se puede equipar herramientas y armas alaves
+label que te dice la posicion
+graficos de modocombate y seguridad
+arreglado bug de mapas oficiales
+no hace falta poner la ip y el puerto para conectarse
+comando /muertes para saber lo que llevas matado
+experiencia por golpe en hechizo y armas
+agregado /salirclan
+agragado /onlineclan
+agregado /cmsg comprobar si funciona bien
+agregado nombre de los gm en verde (Perfecto debes poner el nombre al clan GAME MASTER)
+colores diferentes cuando a una criatura le queda poca vida y pulsas encima
+ahora pone un label con la gente online que hay en cada momento.
+- Poner hechizos por niveles y profesion
+- Poner raza orca y hobbit.
+- Poner diferencia de liderasgo segun carisma

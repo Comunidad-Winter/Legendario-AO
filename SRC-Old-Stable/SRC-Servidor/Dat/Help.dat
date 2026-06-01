@@ -1,0 +1,9 @@
+[INIT]
+NumLines=5
+
+[Help]
+Line1=Hola Esto es Legendario Ao si tienes problemas entra en www.legendarioao.com sino quieres acontinuacion tienes unas claves
+Line2=(Caminar = Flechas) 
+Line3=(Hablar = Tipear y luego ENTER) (Gritar = -Mensaje) 
+Line4=(Mensaje privado = \nombre_usuario mensaje) 
+Line5=(Atacar = CONTROL) (Llamar a un GM /GM AYUDA)
